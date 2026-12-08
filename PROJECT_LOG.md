@@ -58,7 +58,7 @@
 
 ## Update Log — GitHub Publish Setup (2026-12-08)
 - Created `README.md` (`# skv` project overview and run instructions)
-- Initializing Git repository (`main`) and configuring remote `origin` (`https://github.com/lunacoderl/skv.git`)
+- Initialized Git repository (`main`), added remote `origin` (`https://github.com/lunacoderl/skv.git`), committed 44 files (`6e7c2fb`), and pushed `main` (`origin/main` tracking configured).
 
 ### Public Assets & SEO
 - `public/robots.txt` — Search crawler allow rules and sitemap pointer
